@@ -13,7 +13,7 @@ Our car can communicate with an android app and send and receive data to it. The
 
 2. Pressing back button causes the car to go backward
 
-3.The right and left button have press and hold design so that when the user keeps their finger on the button the car keeps turning (right or left respectively) and when they take their finger off, the car goes forward or backward depending on whether forward or backward button was pressed before. 
+3. The right and left button have press and hold design so that when the user keeps their finger on the button the car keeps turning (right or left respectively) and when they take their finger off, the car goes forward or backward depending on whether forward or backward button was pressed before. 
 
 4. Pressing the stop button causes the car to stop
 
