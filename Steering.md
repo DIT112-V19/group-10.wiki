@@ -5,5 +5,6 @@ Requirements:
 4. (NF) User should find steering easy
 
 Implementation:
+
 The user can steer in manual mode with four buttons: forward, back, left and right. The car follows the command in a few seconds.
 The car changes its direction on its own accord, whenever it faces an obstacle.
