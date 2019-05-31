@@ -27,5 +27,5 @@ There is also an autonomous driving mode that includes four different options as
 
 3. ”Triangle” mode prompts the car to drive in a way that looks like the car is moving following an imaginary triangle on the ground.
 
-4. ”Stop” button is available in this mode as well and enables the user to stop the car before completing any of the options above.
+4. ”Stop” button is available in this mode as well and enables the user to stop the car before completing Autonomous drive and Line following options above.
 
