@@ -7,6 +7,7 @@
 ### Implementation:
 The user can choose the autonomous mode from the app that prompts the car to move forward on its own accord until it faces an obstacle. If there is an obstacle, it turns left and continues to go forwards until the next obstacle.
 
+### User Scenarios
 Basic flow:
 1. User opens the application.
 2. The application asks for Bluetooth permission.
