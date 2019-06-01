@@ -9,11 +9,7 @@ The car is able to detect obstacles in front using an `Infrared Sensor`. The car
 ### User Scenario:
 
 Basic flow:
-1. User opens the application.
-2. The application asks for Bluetooth permission.
-3. The user allows Bluetooth access.
-4. The user connects to the car.
-5. The application takes the user to the main page.
-6. The user selects `Manual Mode`.
-7. The application takes the user to `Manual Mode` page.
-8. The user can click `forward`, `left`, `right` or `back` button to steer the car.
+1. The car is in `Autonomous Mode`.
+2. The car detects an obstacle in front.
+3. The car changes its direction on its own.
+4. The car keeps in moving forward.
