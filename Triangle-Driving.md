@@ -14,5 +14,5 @@ Basic flow:
 5. The application takes the user to the main page.
 6. The user selects `Autonomous Mode`.
 7. The application takes the user to `Autonomous Mode` page.
-8. The user clicks on the `Trianlge` button.
+8. The user clicks on the `Triangle` button.
 9. The application sends a command to the car via Bluetooth.
